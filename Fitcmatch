@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitMatch - Encontre o Profissional Ideal para Seu Treino</title>
+    <link href="https://cdn.tailwindcss.com" type="text/javascript">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .hero-bg {
+            background: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e43257c4-da47-41c5-b090-3375e921e12f.png') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: transform 0.3s ease;
+        }
+        .testimonial-bg {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Header with Navigation -->
+    <header class="bg-blue-600 text-white shadow-lg fixed top-0 w-full z-50">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-3xl font-bold">FitMatch</h1>
+            <nav class="space-x-6">
+                <a href="#sobre" class="hover:text-yellow-300 transition duration-300">Sobre</a>
+                <a href="#profissionais" class="hover:text-yellow-300 transition duration-300">Profissionais</a>
+                <a href="#clientes" class="hover:text-yellow-300 transition duration-300">Clientes</a>
+                <a href="#planos" class="hover:text-yellow-300 transition duration-300">Planos</a>
+                <a href="#contato" class="hover:text-yellow-300 transition duration-300">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-16">
+        <div class="text-center fade-in">
+            <h2 class="text-5xl font-extrabold mb-4">O Treino Certo, com o Profissional Certo</h2>
+            <p class="text-xl mb-6">Conectamos você a educadores físicos qualificados para alcançar seus objetivos de fitness.</p>
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d867ce11-4e80-46c0-8779-acd46e9d69a0.png" alt="Ilustração de uma mulher treinando com um profissional em academia moderna com equipamentos de alta qualidade e atmosfera motivadora" class="mx-auto mb-4 rounded-full shadow-lg" />
+            <a href="#profissionais" class="inline-block bg-yellow-500 text-black py-3 px-8 rounded-full font-semibold hover:bg-yellow-600 transition duration-300">Encontre Seu Profissional</a>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-20 px-4 bg-white">
+        <div class="container mx-auto text-center">
+            <h3 class="text-4xl font-bold text-blue-600 mb-8">Sobre a FitMatch</h3>
+            <p class="text-lg mb-8">Somos uma plataforma que conecta clientes a profissionais de Educação Física qualificados. Através de um questionário rápido, indicamos os perfis mais adequados para suas necessidades, com opção de atendimento online ou presencial.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card card-hover glass p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3f72fb0c-4b3a-454b-b15c-b7b0c1cb8cc9.png" alt="Profissional de educação física com cliente em sessão de treinamento personalizado mostrando alta visibilidade e conectividade" />
+                    <h4 class="text-2xl font-semibold mt-4">Visibilidade para Profissionais</h4>
+                    <p>Cadastro simples e taxa acessível a partir de R$ 29,90/mês.</p>
+                </div>
+                <div class="card card-hover glass p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f8a86952-f21a-440f-859a-c3cd675f614d.png" alt="Equipe multidisciplinar incluindo treinador, nutricionista e fisioterapeuta colaborando em treinamento integrado" />
+                    <h4 class="text-2xl font-semibold mt-4">Parcerias Integradas</h4>
+                    <p>Formação possível com nutricionistas e fisioterapeutas.</p>
+                </div>
+                <div class="card card-hover glass p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9fba5f04-58b3-4fa0-b963-d26790ad6703.png" alt="Sistema de triagem digital mostrando questionário inteligente conectando cliente ideal ao profissional" />
+                    <h4 class="text-2xl font-semibold mt-4">Triagem Precisa</h4>
+                    <p>Clientes alinhados com especialidade do profissional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profissionais Section -->
+    <section id="profissionais" class="py-20 px-4 bg-gray-100">
+        <div class="container mx-auto">
+            <h3 class="text-4xl font-bold text-center text-blue-600 mb-8">Para Profissionais</h3>
+            <p class="text-center text-lg mb-12">Amplie sua visibilidade e conecte-se a mais clientes qualificados.</p>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="testimonial-bg p-6 rounded-lg shadow-lg">
+                    <h4 class="text-2xl font-semibold mb-4">Depoimentos de Profissionais</h4>
+                    <div class="mb-4">
+                        <p class="italic">"Desde que entrei, recebo contatos qualificados diariamente. Fechei 4 novos alunos no primeiro mês."</p>
+                        <p class="font-bold">- Marcelo T., Personal Trainer</p>
+                    </div>
+                    <div class="mb-4">
+                        <p class="italic">"O questionário facilita encontrar clientes que buscam meu trabalho específico."</p>
+                        <p class="font-bold">- Fernanda R., Treinadora de Vôlei</p>
+                    </div>
+                    <div>
+                        <p class="italic">"Minha visibilidade aumentou drasticamente na plataforma."</p>
+                        <p class="font-bold">- Carlos E., Preparador Físico</p>
+                    </div>
+                </div>
+                <div class="card card-hover glass p-6 rounded-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/38fca70e-8571-417c-94ed-b35b3c62a0bc.png" alt="Diversos profissionais de educação física como treinadores de esportes e academia trabalhando com clientes em ambientes variados" />
+                    <h4 class="text-2xl font-semibold mt-4">O Que Oferecemos</h4>
+                    <ul class="list-disc list-inside mt-4">
+                        <li>Busca inteligente por especialidades.</li>
+                        <li>Pacotes com nutrição e fisioterapia.</li>
+                        <li>Profissionais com formação certificada.</li>
+                    </ul>
+                    <a href="#planos" class="inline-block bg-blue-600 text-white py-2 px-6 rounded mt-6 hover:bg-blue-700 transition duration-300">Ver Planos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clientes Section -->
+    <section id="clientes" class="py-20 px-4 bg-white">
+        <div class="container mx-auto">
+            <h3 class="text-4xl font-bold text-center text-blue-600 mb-8">Para Clientes</h3>
+            <p class="text-center text-lg mb-12">Receba recomendações personalizadas e alcance seus objetivos de fitness com segurança.</p>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="testimonial-bg p-6 rounded-lg shadow-lg">
+                    <h4 class="text-2xl font-semibold mb-4">Depoimentos de Clientes</h4>
+                    <div class="mb-4">
+                        <p class="italic">"Em minutos, encontrei um personal perfeito para meus horários e objetivos."</p>
+                        <p class="font-bold">- Juliana M., 32 anos</p>
+                    </div>
+                    <div class="mb-4">
+                        <p class="italic">"Contratei treino e fisioterapia em pacote. Profissionais excelentes."</p>
+                        <p class="font-bold">- Roberto L., 55 anos</p>
+                    </div>
+                    <div>
+                        <p class="italic">"Gostei da segurança: todos registrados e chat eficaz."</p>
+                        <p class="font-bold">- Ana Paula S., 27 anos</p>
+                    </div>
+                </div>
+                <div class="card card-hover glass p-6 rounded-lg flex items-center justify-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4ad8375e-a1f3-42d0-b4eb-6ce8d28c7464.png" alt="Clientes felizes envolvidas em sessões de treinamento pessoalmente e online mostrando facilidade e resultados" />
+                    <div class="text-center w-full">
+                        <p class="text-lg mb-4">Responda nosso questionário e encontre o profissional ideal!</p>
+                        <button id="quizBtn" class="bg-green-500 text-white py-3 px-8 rounded-full font-semibold hover:bg-green-600 transition duration-300">Iniciar Questionário</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profissionais em Destaque -->
+    <section id="destaque" class="py-20 px-4 bg-gray-100">
+        <div class="container mx-auto">
+            <h3 class="text-4xl font-bold text-center text-blue-600 mb-8">Profissionais em Destaque</h3>
+            <div class="grid md:grid-cols-1 gap-8">
+                <div class="card card-hover glass p-8 rounded-lg shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d1dbfaa1-a50e-4934-bf98-a365917a72cd.png" alt="Foto profissional de Lucas Andrade Silva com pose confiante em academia mostrando equipamentos modernos ao fundo" class="w-full rounded-lg mb-6" />
+                    <h4 class="text-3xl font-bold">Lucas Andrade Silva</h4>
+                    <p class="text-lg"><strong>CREF:</strong> 0000-G/MT</p>
+                    <p class="text-lg"><strong>Local:</strong> Cuiabá – Mato Grosso</p>
+                    <p class="text-lg"><strong>Nota:</strong> 5.0 estrelas</p>
+                    <h5 class="text-2xl font-semibold mt-4">Áreas de Atuação</h5>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Esportes: Treinamento em Futebol, Natação, Condicionamento para Corrida.</li>
+                        <li>Academia: Personal Training para emagrecimento, hipertrofia e condicionamento.</li>
+                        <li>Atendimento: Consultoria presencial e online.</li>
+                    </ul>
+                    <h5 class="text-2xl font-semibold mt-4">Formação</h5>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Bacharelado em Educação Física – UFMT</li>
+                        <li>Pós-graduação em Biomecânica do Movimento Humano – UNESP</li>
+                        <li>Curso de Treinador de Futebol (CBF Academy)</li>
+                        <li>Certificações em Natação, Personal Training e Treinamento Funcional</li>
+                    </ul>
+                    <h5 class="text-2xl font-semibold mt-4">Agenda</h5>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Segunda: 18h-20h</li>
+                        <li>Quarta: 18h-23h</li>
+                        <li>Sexta: 12h-20h</li>
+                    </ul>
+                    <a href="mailto:Fitmatchbr@gmail.com" class="inline-block bg-blue-600 text-white py-2 px-6 rounded mt-6 hover:bg-blue-700 transition duration-300">Contato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos Section -->
+    <section id="planos" class="py-20 px-4 bg-white">
+        <div class="container mx-auto">
+            <h3 class="text-4xl font-bold text-center text-blue-600 mb-8">Planos para Profissionais</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card card-hover glass p-6 rounded-lg shadow-lg text-center">
+                    <h4 class="text-3xl font-semibold mb-4">Básico</h4>
+                    <p class="text-5xl font-bold text-blue-600 mb-4">R$ 29,90/mês</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/52e4ecea-1eac-41fd-aadc-19bb0df0267e.png" alt="Ícone representando plano básico com elementos simples como perfil de usuário e busca básica" />
+                    <ul class="text-left mt-4">
+                        <li>Cadastro de currículo</li>
+                        <li>Perfil na busca</li>
+                        <li>Chat para contatos</li>
+                        <li>Relatório de visualizações</li>
+                    </ul>
+                    <button class="bg-blue-600 text-white py-2 px-6 rounded mt-6 hover:bg-blue-700 transition duration-300">Inscrever-se</button>
+                </div>
+                <div class="card card-hover glass p-6 rounded-lg shadow-lg text-center border-4 border-yellow-500">
+                    <h4 class="text-3xl font-semibold mb-4">Premium</h4>
+                    <p class="text-5xl font-bold text-blue-600 mb-4">R$ 49,90/mês</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6ddd6c6a-de07-41d7-8dd4-317878631ac5.png" alt="Ícone representando plano premium com estrelas de destaque e campanhas publicitárias ilustradas" />
+                    <ul class="text-left mt-4">
+                        <li>Perfil em destaque</li>
+                        <li>Campanhas de marketing</li>
+                        <li>Anúncios impulsionados</li>
+                        <li>Selo destaque</li>
+                    </ul>
+                    <button class="bg-yellow-500 text-black py-2 px-6 rounded mt-6 hover:bg-yellow-600 transition duration-300">Inscrever-se</button>
+                </div>
+                <div class="card card-hover glass p-6 rounded-lg shadow-lg text-center">
+                    <h4 class="text-3xl font-semibold mb-4">Premium Plus</h4>
+                    <p class="text-5xl font-bold text-blue-600 mb-4">R$ 69,90/mês</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/08a8968e-7d7f-4a05-9455-5f2cd98cebd5.png" alt="Ícone representando plano avançado com features extras como suporte prioritário e consultorias" />
+                    <ul class="text-left mt-4">
+                        <li>Todos benefícios Premium</li>
+                        <li>Acesso antecipado a recursos</li>
+                        <li>Suporte prioritário</li>
+                        <li>Consultoria de marketing</li>
+                    </ul>
+                    <button class="bg-blue-600 text-white py-2 px-6 rounded mt-6 hover:bg-blue-700 transition duration-300">Inscrever-se</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="py-20 px-4 bg-gray-100">
+        <div class="container mx-auto text-center">
+            <h3 class="text-4xl font-bold text-blue-600 mb-8">Entre em Contato</h3>
+            <div class="glass p-8 rounded-lg max-w-2xl mx-auto">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/56cd8c6d-7aaf-4a48-bbaf-7cd973336882.png" alt="Ilustração de equipe de contato com profissionais prontos para ajudar via email, telefone e localização" class="mb-6 mx-auto rounded-lg" />
+                <p class="text-lg mb-4">Tem dúvidas ou precisa de suporte? Estamos aqui para ajudar!</p>
+                <p><strong>Email:</strong> <a href="mailto:Fitmatchbr@gmail.com" class="text-blue-600 hover:underline">Fitmatchbr@gmail.com</a></p>
+                <p><strong>Telefone:</strong> (65) 1111-1111</p>
+                <p><strong>Localização:</strong> Várzea Grande – MT</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-600 text-white py-8 px-4">
+        <div class="container mx-auto text-center">
+            <p>© 2024 FitMatch. Todos os direitos reservados.</p>
+            <p>Plataforma desenvolvida para conectar treinamento físico personalizado.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript para interatividade -->
+    <script>
+        // Animações no scroll
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card, .hero-bg > div').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Simulação do questionário
+        document.getElementById('quizBtn').addEventListener('click', () => {
+            alert('Questionário iniciado! Em breve, conectaremos você ao profissional ideal.');
+            // Aqui poderia redirecionar para uma página ou modal do questionário
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
